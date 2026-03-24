@@ -1,0 +1,1 @@
+const express = require('express');\nconst aiRoutes = require('./routes/aiRoutes');\nconst app = express();\napp.use(express.json());\n\napp.use('/api/ai', aiRoutes);\n\nconst PORT = process.env.PORT || 5000;\napp.listen(PORT, () => {\n  console.log(`Server running on port ${PORT}`);\n});\n
